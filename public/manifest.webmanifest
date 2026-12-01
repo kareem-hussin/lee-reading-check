@@ -1,0 +1,9 @@
+{
+  "name": "Lee — Phil-IRI Reading Check",
+  "short_name": "Lee",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ee",
+  "theme_color": "#0f6e5c",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

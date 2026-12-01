@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lee — Chavacano Word Check</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    body { background: var(--bg); }
+    header { background: var(--brand); color: #fff; padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; }
+    header .brand { display: flex; align-items: baseline; gap: 10px; } header .logo { color: #fff; }
+    header .tag-line { opacity: .85; font-size: 13px; } header a { color: #fff; font-weight: 800; }
+    main { max-width: 560px; margin: 0 auto; padding: 16px; }
+    main h2 { margin-top: 4px; }
+    .row { display: flex; align-items: center; } .between { justify-content: space-between; }
+    .tag { font-size: 11px; font-weight: 800; padding: 2px 8px; border-radius: 7px; background: var(--grey-bg); color: var(--grey); }
+    .stack > * { display: block; }
+    .btn.ghost { --b: var(--card); --s: var(--line); --t: var(--ink); }
+    .btn.go { --b: #2B7F48; --s: #1D5C33; --t: #fff; } .btn.warn { --b: #C2353B; --s: #8E2329; --t: #fff; }
+    .btn.big { width: 100%; padding: 15px; font-size: 16px; }
+    mark { background: var(--amber-bg); color: inherit; border-radius: 4px; padding: 0 2px; }
+    .word { display: grid; gap: 8px; }
+    .word .src { font-size: 1.3rem; font-weight: 800; }
+    .word .cbk { font-size: 1.15rem; }
+    .word.ok { border-color: var(--ind); background: var(--ind-bg); }
+    .word.fix { border-color: var(--ins); background: var(--ins-bg); }
+    .word.no { border-color: var(--fru); background: var(--fru-bg); opacity: .8; }
+    .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    .choices .btn { padding: 12px 6px; }
+    .progress { position: sticky; top: 0; z-index: 3; background: var(--bg); padding: 8px 0; }
+    .bar { height: 10px; background: var(--line); border-radius: 99px; overflow: hidden; }
+    .bar i { display: block; height: 100%; background: var(--brand); transition: width .2s; }
+    textarea.out { font: 12px/1.4 ui-monospace, Consolas, monospace; }
+  </style>
+</head>
+<body>
+  <header><div class="brand"><span class="logo">Lee</span><span class="tag-line">Chavacano word check</span></div>
+    <nav><a href="./" style="color:inherit">← App</a></nav></header>
+  <main>
+    <section class="card">
+      <h2>Para na Chavacano speaker</h2>
+      <p>Teachers see these Chavacano meanings next to words that pupils miss. For each word, tap one:</p>
+      <ul class="plain">
+        <li><b>✓ Tama</b>: the Chavacano is correct</li>
+        <li><b>✏️ Fix</b>: type the correct Chavacano</li>
+        <li><b>✗ Remove</b>: no good Chavacano word, leave it out</li>
+      </ul>
+      <p class="muted small">Your answers save on this phone as you go. When you finish, press <b>Copy results</b> and send the text to the team.</p>
+      <label>Your name (optional) <input id="who" placeholder="e.g. Tita Rosa"></label>
+    </section>
+    <div class="progress"><div class="row between small"><span id="count"></span><span class="muted">Filipino &amp; English → Chavacano</span></div><div class="bar"><i id="bar"></i></div>
+      <label class="small" style="display:flex;gap:8px;align-items:center;margin:8px 0 0;font-weight:700"><input type="checkbox" id="showall" style="width:auto;margin:0"> Also show words already verified</label></div>
+    <div id="list"></div>
+    <section class="card">
+      <h2>Missing a word?</h2>
+      <form id="add" class="stack">
+        <label>Filipino or English word <input name="w" required></label>
+        <label>Chavacano <input name="c" required></label>
+        <button class="btn">Add word</button>
+      </form>
+    </section>
+    <section class="card">
+      <h2>Done?</h2>
+      <button class="btn big" id="copy">📋 Copy results</button>
+      <p class="muted small" id="copied"></p>
+      <details><summary class="small">Show results text</summary><textarea class="out" id="out" rows="12" readonly></textarea></details>
+    </section>
+  </main>
+  <script type="module" src="verify.js"></script>
+</body>
+</html>

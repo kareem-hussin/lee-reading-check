@@ -1,0 +1,33 @@
+CHAVACANO CHECK by (no name) on 12/1/2026, 12:39:27 PM
+OK lolo = lolo / abuelo
+OK gumigising = ta levanta
+FIX maliit = diutay   (was: chiquito)
+OK mainit = caliente
+OK araw = sol
+OK tumitigil = ta para
+OK puno = lleno
+OK masayang = alegre
+OK tinutulungan = ta ayuda
+OK malaking = grande
+FIX ipinagbibili = ta kumpra   (was: ta vende)
+OK perang = cen
+OK pagkain = comida
+FIX pag-aaral = estudiya   (was: estudio)
+OK year = año
+FIX people = hente   (was: gente)
+OK watch = mira
+OK race = carrera
+OK red = colorao
+OK yellow = amarillo
+OK green = verde
+OK blue = azul
+OK big = grande
+OK water = agua
+OK boats = baroto
+FIX fast = kore   (was: ligero)
+OK sail = vela
+OK won = gana
+OK shouted = grita
+
+Applied: all except ipinagbibili (held: "ta kumpra" = buys, passage word means "sells"; needs re-confirmation).
+Re-confirmed by speaker: ipinagbibili = ta vende

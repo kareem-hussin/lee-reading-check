@@ -1,0 +1,12 @@
+{
+  "name": "lee-reading-check",
+  "version": "1.0.0",
+  "description": "Phil-IRI oral reading test scorer for Zamboanga teachers",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/scoring.test.mjs test/glossary.test.mjs"
+  }
+}

@@ -1,0 +1,4 @@
+node_modules/
+.claude/
+# Contains the event sheet number and build code, which the sheet says are yours alone.
+SUBMISSION.md
